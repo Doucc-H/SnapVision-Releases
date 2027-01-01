@@ -1,0 +1,2 @@
+c10dfc9ddb06600981d98e7f338b348c5dfe59a647cc03e9488db9b9ac88e8d5  SnapVision-v1.0.0-Windows-x64-Setup.exe
+7508a8b8d206b3ae6e966fe1fd9d244a2e7cb9d39d93b2477d24c15339a6d36e  SnapVision-v1.0.0-Third-Party-Sources.zip
