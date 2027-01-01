@@ -1,0 +1,52 @@
+name: "Bug 反馈 / Bug report"
+description: "报告识别、翻译、安装或其他异常 / Report a reproducible problem"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先搜索已有 Issues，避免重复反馈。请勿公开个人信息、敏感截图或安全漏洞细节。
+        Search existing issues first. Do not post personal information, sensitive screenshots, or security vulnerability details.
+  - type: input
+    id: version
+    attributes:
+      label: "SnapVision 版本 / Version"
+      placeholder: "v1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: "操作系统 / OS"
+      placeholder: "Windows 11 x64，例如 25H2"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "问题描述 / What happened?"
+      description: "请描述实际表现、报错及是否持续出现。Describe the problem and any error."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "复现步骤 / Steps to reproduce"
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "预期结果 / Expected behavior"
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: "补充信息（选填）/ Additional information"
+      description: "可附脱敏截图或日志。Optional: redacted screenshots or logs."
