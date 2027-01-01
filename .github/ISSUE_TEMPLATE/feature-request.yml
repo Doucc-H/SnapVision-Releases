@@ -1,0 +1,29 @@
+name: "功能建议 / Feature request"
+description: "提出新功能或体验改进 / Suggest an improvement"
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先搜索已有建议。请勿附带个人信息或敏感截图。
+        Search existing suggestions first. Do not share personal information or sensitive screenshots.
+  - type: textarea
+    id: request
+    attributes:
+      label: "建议内容 / What would you like?"
+      description: "简述你希望增加或改进的功能。Describe the feature or improvement."
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: "使用场景 / Why is it useful?"
+      description: "说明它能解决什么问题。What problem would it solve?"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "补充信息（选填）/ Additional information"
+      description: "可附脱敏示意图或示例。Optional: redacted mockups or examples."
